@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.h5
+*.ipynb
+*.log
+.DS_Store
