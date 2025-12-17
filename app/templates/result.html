@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background: #f0f0f0;
+        }
+        .container {
+            width: 450px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+        }
+        .positive {
+            color: green;
+            font-weight: bold;
+        }
+        .negative {
+            color: red;
+            font-weight: bold;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Prediction Result</h2>
+
+    <p><b>Input Text:</b> {{ text }}</p>
+
+    <p><b>Sentiment:</b>
+        {% if sentiment == "Positive" %}
+            <span class="positive">{{ sentiment }}</span>
+        {% else %}
+            <span class="negative">{{ sentiment }}</span>
+        {% endif %}
+    </p>
+
+    <p><b>Confidence Score:</b> {{ confidence }}</p>
+
+    <a href="/">← Back to Home</a>
+</div>
+
+</body>
+</html>
